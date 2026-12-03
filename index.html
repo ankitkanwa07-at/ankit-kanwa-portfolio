@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio website of Ankit Kanwa, Civil Engineering student at Gogte Institute of Technology.">
+<title>Ankit Kanwa | Personal Portfolio</title>
+<style>
+:root{--navy:#10233f;--blue:#2364aa;--cyan:#55c2c9;--ink:#172337;--muted:#637187;--paper:#f5f8fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+header{position:sticky;top:0;z-index:5;background:rgba(16,35,63,.96);backdrop-filter:blur(12px);color:white}
+.nav{max-width:1100px;margin:auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;letter-spacing:.4px;font-size:1.08rem}.brand span{color:var(--cyan)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#eaf3ff;text-decoration:none;font-size:.91rem}nav a:hover{color:var(--cyan)}
+.hero{background:linear-gradient(125deg,#10233f 0%,#174a78 58%,#2364aa 100%);color:white;padding:86px 24px 92px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(255,255,255,.18);border-radius:50%;right:7%;top:-130px;box-shadow:0 0 0 38px rgba(255,255,255,.035),0 0 0 78px rgba(255,255,255,.025)}
+.hero-inner{max-width:1100px;margin:auto;position:relative;z-index:1}
+.eyebrow{color:#8de4e5;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}
+h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.05;margin:12px 0 18px;letter-spacing:-2px}
+.hero p{font-size:1.13rem;color:#d9e7f7;max-width:650px;margin:0 0 28px}
+.btn{display:inline-block;background:var(--cyan);color:#09213b;padding:12px 21px;border-radius:7px;text-decoration:none;font-weight:800}
+.btn.outline{background:transparent;color:white;border:1px solid rgba(255,255,255,.55);margin-left:8px}
+.wrap{max-width:1100px;margin:auto;padding:64px 24px}.section-kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1.7px;font-size:.76rem}
+h2{font-size:2rem;margin:5px 0 24px;color:var(--navy);letter-spacing:-.6px}
+.intro{max-width:760px;color:var(--muted);font-size:1.04rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;padding:24px;border:1px solid #e5ebf3;border-radius:13px;box-shadow:0 8px 28px rgba(22,48,82,.055)}
+.card .icon{font-size:1.6rem}.card h3{margin:8px 0;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+.bio{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.info div{background:white;border:1px solid #e5ebf3;border-radius:9px;padding:13px}.info small{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.8px}.info strong{color:var(--navy)}
+.highlight{background:var(--navy);color:white;border-radius:14px;padding:28px}.highlight h3{margin-top:0;color:#8de4e5}.highlight p{color:#d8e5f4}
+.list{padding-left:20px;color:var(--muted)}.list li{margin:8px 0}
+footer{background:#0b1b31;color:#d9e7f7;padding:32px 24px;text-align:center}footer p{margin:4px}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.contact a{color:var(--blue);text-decoration:none;font-weight:700}
+.note{font-size:.85rem;color:var(--muted);margin-top:18px}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.grid{grid-template-columns:1fr}.bio{grid-template-columns:1fr}.hero{padding:65px 24px}.info{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand">ANKIT<span>.</span></div><nav>
+<a href="#about">About</a><a href="#education">Education</a><a href="#interests">Interests</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="hero-inner">
+<div class="eyebrow">Civil Engineering Student · Personal Portfolio</div>
+<h1>Ankit Kanwa</h1>
+<p>Curious about construction, technology, business and personal growth. I am building my knowledge one experience at a time.</p>
+<a class="btn" href="#about">Explore my profile</a><a class="btn outline" href="#contact">Get in touch</a>
+</div></section>
+<section class="wrap" id="about"><div class="section-kicker">A little introduction</div><h2>About Me</h2>
+<div class="bio"><div><p class="intro">Hello! I am <strong>Ankit Kanwa</strong>, a first-year Bachelor of Engineering student in Civil Engineering at <strong>Gogte Institute of Technology</strong>. I enjoy learning about the built environment, computers and the ideas that turn plans into real projects.</p>
+<p class="intro">I value curiosity, discipline, teamwork and continuous learning. My experience in national-level sports has helped me appreciate preparation, commitment and working towards a goal.</p>
+<div class="info">
+<div><small>Full name</small><strong>Ankit Kanwa</strong></div><div><small>Course</small><strong>B.E. Civil</strong></div>
+<div><small>Year</small><strong>1st Year</strong></div><div><small>College</small><strong>Gogte Institute of Technology</strong></div>
+</div></div>
+<div class="highlight"><h3>My outlook</h3><p>“Learn consistently, stay grounded, and turn ambition into meaningful work.”</p><p>I am interested in developing the technical foundation and practical understanding needed for a future in construction and building.</p></div></div>
+</section>
+<section class="wrap" id="education" style="background:#edf3fa;max-width:none"><div style="max-width:1100px;margin:auto"><div class="section-kicker">Academic profile</div><h2>Education</h2><div class="card"><h3>Bachelor of Engineering (B.E.) — Civil Engineering</h3><p><strong>Gogte Institute of Technology</strong> · First Year</p><p class="note">Academic year: [Add academic year] &nbsp; | &nbsp; USN: [Add USN if required]</p></div></div></section>
+<section class="wrap" id="interests"><div class="section-kicker">What motivates me</div><h2>Interests & Hobbies</h2><div class="grid">
+<div class="card"><div class="icon">🏗️</div><h3>Construction & Building</h3><p>I am interested in construction, the work of builders and how structures are planned and developed.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Computers & Technology</h3><p>I enjoy learning about computers and exploring how digital tools can support learning and productivity.</p></div>
+<div class="card"><div class="icon">📈</div><h3>Trading & Stock Market</h3><p>I am interested in learning about financial markets, trading concepts and responsible financial awareness.</p></div>
+<div class="card"><div class="icon">✈️</div><h3>Travelling</h3><p>Travelling helps me discover new places, people and perspectives.</p></div>
+<div class="card"><div class="icon">👔</div><h3>Business & Fashion</h3><p>I like exploring business ideas, style and the creativity behind brands.</p></div>
+<div class="card"><div class="icon">🏋️</div><h3>Fitness</h3><p>I value fitness, strength, consistency and a healthy, balanced routine.</p></div>
+</div></section>
+<section class="wrap" id="activities" style="background:#edf3fa;max-width:none"><div style="max-width:1100px;margin:auto"><div class="section-kicker">Experience & contribution</div><h2>Achievements & Social Activities</h2><div class="grid">
+<div class="card"><div class="icon">🏅</div><h3>Sports Achievement</h3><p>Played at national level in sports. <em>[Add sport name, year, event and certificate details.]</em></p></div>
+<div class="card"><div class="icon">🤝</div><h3>Community Work</h3><p>Interested in taking part in community activities and contributing positively to society.</p></div>
+<div class="card"><div class="icon">💙</div><h3>Helping Others</h3><p>I believe in supporting people when possible and being a responsible member of my community.</p></div>
+</div><p class="note">Please add only activities and achievements you have personally completed. Specific event details can make this section stronger.</p></div></section>
+<section class="wrap" id="contact"><div class="section-kicker">Let's connect</div><h2>Contact</h2><p class="intro">Thank you for visiting my personal website. You can update the placeholders below with your preferred contact details.</p>
+<div class="contact"><a href="mailto:your.email@example.com">Email: [Add your email]</a><a href="#">LinkedIn: [Add profile link]</a><a href="#">Instagram: [Add profile link]</a></div>
+<p class="note">Location: [Add city] · Phone: [Add phone number if you want it public]</p>
+</section>
+</main>
+<footer><p><strong>Ankit Kanwa</strong> · B.E. Civil Engineering · Gogte Institute of Technology</p><p>© 2026 Personal Portfolio. Created as an Essentials of IT course project.</p></footer>
+</body></html>
